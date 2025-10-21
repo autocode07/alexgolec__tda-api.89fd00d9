@@ -305,14 +305,12 @@ class OrderBuilder(EnumEnforcer):
         '''
         self._price = None
         return self
-
-    # ActivationPrice
     def set_activation_price(self, activation_price):
         '''
         Set the activation price.
         '''
-        if activation_price <= 0.0:
-            raise ValueError('activation price must be positive')
+        self._activationPrice = activation_price
+        return self
         self._activationPrice = activation_price
         return self
 
