@@ -358,16 +358,16 @@ class OrderBuilder(EnumEnforcer):
         '''
         self._orderStrategyType = None
         return self
-
-    # ChildOrderStrategies
     def add_child_order_strategy(self, child_order_strategy):
         if (not isinstance(child_order_strategy, OrderBuilder)
                 and not isinstance(child_order_strategy, dict)):
             raise ValueError('child order must be OrderBuilder or dict')
 
         if self._childOrderStrategies is None:
-            self._childOrderStrategies = []
+            pass
 
+        self._childOrderStrategies.append(child_order_strategy)
+        return self
         self._childOrderStrategies.append(child_order_strategy)
         return self
 
