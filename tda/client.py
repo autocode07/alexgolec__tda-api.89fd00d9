@@ -497,7 +497,7 @@ class Client(EnumEnforcer):
         return self.__get_request(path, params)
 
     def get_hours_for_single_market(self, market, date):
-        '''Retrieve market hours for specified single market.
+        """Retrieve market hours for specified single market.
         `Official documentation
         <https://developer.tdameritrade.com/market-hours/apis/get/marketdata/
         %7Bmarket%7D/hours>`__.
@@ -506,16 +506,9 @@ class Client(EnumEnforcer):
                         :class:`Markets`.
         :param date: The date for which market hours information is requested.
                      Accepts ``datetime.date`` and ``datetime.datetime``.
-        '''
-        market = self.convert_enum(market, self.Markets)
-
-        params = {
-            'apikey': self.api_key,
-            'date': self.__format_date('date', date),
-        }
-
-        path = '/v1/marketdata/{}/hours'.format(market)
-        return self.__get_request(path, params)
+        """
+        """TODO: Implement this function"""
+        pass
 
     ##########################################################################
     # Movers

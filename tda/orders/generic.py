@@ -34,7 +34,7 @@ def _truncate_float(flt):
     return '{:.2f}'.format(float(int(flt * 100)) / 100.0)
 
 
-class OrderBuilder(EnumEnforcer):
+class OrderBuilder():
     '''
     Helper class to create arbitrarily complex orders. Note this class simply
     implements the order schema defined in the `documentation
@@ -275,14 +275,12 @@ class OrderBuilder(EnumEnforcer):
 
     # PriceLinkType
     def set_price_link_type(self, price_link_type):
-        '''
+        """
         Set the price link type. See
         :class:`~tda.orders.common.PriceLinkType` for more details.
-        '''
-        price_link_type = self.convert_enum(
-            price_link_type, common.PriceLinkType)
-        self._priceLinkType = price_link_type
-        return self
+        """
+        """TODO: Implement this function"""
+        pass
 
     def clear_price_link_type(self):
         '''

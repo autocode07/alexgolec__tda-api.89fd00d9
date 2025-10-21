@@ -126,9 +126,8 @@ def _enable_bug_report_logging(output=sys.stderr, loggers=None):
         logger.addHandler(handler)
 
     def write_logs():
-        for msg in handler.messages:
-            msg = tda.LOG_REDACTOR.redact(msg)
-            print(msg, file=output)
+        """TODO: Implement this function"""
+        pass
     atexit.register(write_logs)
 
     get_logger().debug('tda-api version {}'.format(tda.__version__))

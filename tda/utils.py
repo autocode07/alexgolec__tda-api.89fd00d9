@@ -18,15 +18,8 @@ class EnumEnforcer:
                 type(value).__name__))
 
     def convert_enum(self, value, required_enum_type):
-        if value is None:
-            return None
-
-        if isinstance(value, required_enum_type):
-            return value.value
-        elif self.enforce_enums:
-            self.type_error(value, required_enum_type)
-        else:
-            return value
+        """TODO: Implement this function"""
+        pass
 
     def convert_enum_iterable(self, iterable, required_enum_type):
         if iterable is None:

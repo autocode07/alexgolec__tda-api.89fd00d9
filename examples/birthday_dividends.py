@@ -13,12 +13,8 @@ YOUR_BIRTHDAY = datetime.datetime(year=1969, month=4, day=20)
 
 
 def make_webdriver():
-    # Import selenium here because it's slow to import
-    from selenium import webdriver
-
-    driver = webdriver.Chrome()
-    atexit.register(lambda: driver.quit())
-    return driver
+    """TODO: Implement this function"""
+    pass
 
 
 # Create a new client

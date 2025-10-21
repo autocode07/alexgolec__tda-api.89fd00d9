@@ -24,13 +24,8 @@ class _BaseFieldEnum(Enum):
 
     @classmethod
     def key_mapping(cls):
-        try:
-            return cls._key_mapping
-        except AttributeError:
-            cls._key_mapping = dict(
-                (str(enum.value), name)
-                for name, enum in cls.__members__.items())
-            return cls._key_mapping
+        """TODO: Implement this function"""
+        pass
 
     @classmethod
     def relabel_message(cls, old_msg, new_msg):
